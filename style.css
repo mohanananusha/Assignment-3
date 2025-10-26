@@ -1,0 +1,385 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+.header{
+   height: 100vh;
+   width: 100%;
+    color: white;
+    background-image: url(background\ image..avif);
+    background-size: cover;
+    background-position: center;  
+    justify-content: space-between;
+    background: linear-gradient(to right, #d0d7b7 ,#e55416);
+}
+.main-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1%;
+    padding-left: 3%;
+    padding-right: 3%;
+    font-weight: 400;
+    background-color: #16e5cd;
+}
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 10px 25px;
+    font-weight: bold;
+} 
+ nav ul li a:hover{
+    color: black;
+ }
+ nav ul li a {
+   color: white;
+ }
+ .content {
+    position: absolute;
+    top: 27%;
+    left:32%;
+    color: black;
+ }
+ #main{
+   color: #166FE5;
+font-weight: bold;
+font-size: 45px;
+}
+#submain{
+   color: black;
+   font-size: 18px;
+   padding-left: 5%;
+   padding-top: 4%;
+   font-weight: bold;
+   font-family: 'Times New Roman', Times, serif;
+}
+#title{
+   font-size: 20px;
+   
+}
+ nav h3{
+    color: blue;
+ }
+ .About-me{
+  background: linear-gradient(to right, #D7C7B7 ,#e55416);
+   width: 100%;
+   padding: 100px 3%;
+    display: flex;
+   align-items: center;
+   justify-content: space-around;
+   
+ }
+ .About-me img{
+   height:60vh;
+   align-items: center;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px red;
+ }
+ .About-text{
+font-size: 30px;
+
+
+}
+.About-text h4{
+   font-size: 50px;
+   text-transform: capitalize;
+   margin-bottom: 30px; 
+}
+.About-text p{
+   font-family: 'Times New Roman', Times, serif;
+}
+.box{ 
+    background: linear-gradient(to right, #D7C7B7 ,#166FE5);
+   height: 90vh;
+
+}
+.box h1{
+   text-align: center;
+}
+.para{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   color: white;
+   font-family: 'Times New Roman', Times, serif;
+   
+}
+.test-2{
+   display: flex;
+   min-height: 15px;
+   align-items: center;
+   justify-content: center;
+}
+.test{
+   height: 400px;
+   width: 390px;
+   padding: 30px 40px;
+   background-color: black;
+   margin: 20px;
+   border-radius: 20px;
+   text-align: center;
+   position: relative;
+
+}
+.test h5{
+   color: #166FE5;
+   font-size: 30px;
+   margin-bottom: 25px;
+}
+.pro-para p{
+   font-family: 'Times New Roman', Times, serif;
+}
+.card{ 
+  background: linear-gradient(to right, #D7C7B7 ,#166FE5);
+   height: 90vh;
+
+}
+.card h1{
+   text-align: center;
+}
+.pro-para{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   color: #D7C7B7;
+   font-family: 'Times New Roman', Times, serif;
+   
+}
+.pro-2{
+   display: flex;
+   min-height: 15px;
+   align-items: center;
+   justify-content: center;
+}
+.project{
+   height: 150px;
+   width: 350px;
+   padding: 30px 40px;
+   background-color: gray;
+   margin: 20px;
+   border-radius: 20px;
+   text-align: center;
+   position: relative;
+   overflow: hidden;
+   transition: height 5s;
+}
+.project:hover{
+   height: 500px;
+   width: 390px;
+}
+.project h5{
+   color: #166FE5;
+   font-size: 30px;
+   margin-bottom: 25px;
+}
+.project img{
+   width:100px;
+   border-radius: 5px;
+}
+.Contact{
+   background-color: #D7C7B7;
+   height: 100vh;
+   
+}
+.input{
+   display: flex;
+   justify-content: space-between;
+   margin: 100px;
+   padding-left: 50px;
+
+}
+.msg{
+  display: flex;
+ 
+   box-sizing: border-box;
+   padding-left: 500px;
+}
+.msg textarea{
+   width: 500px;
+   height: 100px;
+}
+.contact{
+       background: linear-gradient(to right, #D7C7B7 ,#166FE5);
+
+   height: 90vh;
+   width: 100%;
+}
+.contact-box{
+   display: flex;
+   background-color: gray;
+}
+.contact-left{
+   flex-basis: 60%;
+   padding: 40px 60px;
+}
+.contact-right{
+   flex-basis: 60%;
+   padding: 40px;
+   background-color: #35393f;
+}
+.contact h3{
+   text-align: center;
+   font-weight: 900;
+   margin-bottom: 20px;
+   font-size: 25px;
+}
+.input-rows{
+   display: flex;
+   justify-content: space-between;
+   margin-bottom: 10px;
+}
+textarea{
+   width: 100%;
+   border-radius: 5px;
+}
+.button{
+   border-radius: 5px;
+   color: #166FE5;
+   background-color: black;
+}
+
+tr td:first-child{
+   padding-bottom: 10px;
+   padding-right: 30px;
+   font-family: 'Times New Roman', Times, serif;
+   text-align: center;
+}
+.contact-right{
+   padding-top: 5px;
+}
+tr td:last-child{
+   font-family: 'Times New Roman', Times, serif;
+   color: white;
+   text-align: center;
+}
+.footer{
+   background-color: #D7C7B7;
+   background-color: #166FE5;
+   text-align: center;
+   color: white;
+   font-family: 'Times New Roman', Times, serif;
+   height: 20px;
+}
+/* ============ Tablet View ============ */
+@media (max-width: 1024px) {
+  .About-me {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .About-me img {
+    height: 40vh;
+    padding-left: 0;
+    margin-bottom: 20px;
+  }
+
+  .test-2,
+  .pro-2 {
+    flex-direction: column;
+  }
+
+  .test,
+  .project {
+    width: 80%;
+  }
+
+  .input,
+  .msg {
+    flex-direction: column;
+    padding-left: 0;
+    margin: 50px auto;
+  }
+
+  .msg textarea {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .contact-box {
+    flex-direction: column;
+  }
+
+  .contact-left,
+  .contact-right {
+    width: 100%;
+    padding: 20px;
+  }
+}
+
+
+/* ============ Mobile View ============ */
+@media (max-width: 768px) {
+  .main-top {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  nav ul li {
+    display: block;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .content {
+    top: 20%;
+    left: 10%;
+    text-align: center;
+  }
+
+  #main {
+    font-size: 30px;
+  }
+
+  #submain {
+    font-size: 16px;
+    padding-left: 0;
+  }
+
+  .About-text h4 {
+    font-size: 30px;
+  }
+
+  .box,
+  .card {
+    height: auto;
+    padding: 50px 20px;
+  }
+
+  .test,
+  .project {
+    width: 90%;
+  }
+
+  .msg textarea {
+    width: 100%;
+  }
+}
+
+
+/* ============ Very Small Mobile ============ */
+@media (max-width: 480px) {
+  #main {
+    font-size: 25px;
+  }
+
+  #submain {
+    font-size: 14px;
+  }
+
+  .About-me img {
+    width: 80%;
+    height: auto;
+  }
+
+  .test,
+  .project {
+    padding: 20px;
+  }
+
+  .footer {
+    font-size: 12px;
+    padding: 5px;
+  }
+}
